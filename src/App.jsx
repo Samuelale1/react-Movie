@@ -10,7 +10,7 @@ const App = () => {
             </div>
             <div className="wrapper">
                 <header>
-                    <img src="./hero.png" alt="hero" />
+                    <img src="public/hero.png" alt="hero" />
                     <h1>Find <span className="text-gradient">Movies</span> You'll Enjoy Without the Hassle </h1>
                 </header>
 

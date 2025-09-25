@@ -4,7 +4,7 @@ const Search = ({searchTerm,setsearchTerm}) => {
     return (
         <div className="search">
             <div>
-                <img src="search.svg" className="logo" alt="logo" />
+                <img src="public/search.svg" className="logo" alt="logo" />
 
                 <input type="text"
                 placeholder="Search through thousands of movies ..."
